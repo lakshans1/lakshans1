@@ -55,11 +55,17 @@ I'm **Deniye Hewadura Gedra Chamal Saliya Lakshan Dharmasena**, an ICT undergrad
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=lakshans1&show_icons=true&theme=github_dark&title_color=22d3ee&icon_color=38bdf8&hide_border=true" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshans1&layout=compact&theme=github_dark&title_color=22d3ee&hide_border=true" alt="Top languages" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=lakshans1&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lakshans1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshans1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+  <br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=lakshans1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
 </div>
+
 
 ## 🐍 Contribution Activity
 
