@@ -52,19 +52,24 @@ I'm **Deniye Hewadura Gedra Chamal Saliya Lakshan Dharmasena**, an ICT undergrad
 
 <!-- Add links to your actual repositories when published. -->
 
-## 📊 GitHub Analytics
+## 📈 GitHub Activity
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lakshans1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=lakshans1&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshans1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <br/><br/>
 
-  <br/>
+  <a href="https://github.com/lakshans1?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=lakshans1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br/><br/>
+
+  <b>Consistency is the key to progress.</b>
 
 </div>
+
 
 
 ## 🐍 Contribution Activity
